@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="320" viewBox="0 0 200 320">
+  <!--
+    Aurorae 9-patch frame.
+    The top border (titlebar) graphic is intentionally drawn MUCH taller (80px)
+    than the real titlebar height. KWin draws the client window on top of the
+    frame, so any excess titlebar below the real titlebar height is hidden behind
+    the window. This guarantees the visible titlebar is always painted solid all
+    the way down to the window edge, so there can be no transparent gap, whatever
+    the exact titlebar height KWin computes from the rc file.
+    The other three borders stay 1px (thin resize edges).
+  -->
+
+  <!-- ACTIVE window -->
+  <rect id="decoration-topleft"     x="0"   y="0"   width="1"   height="80" fill="#31363b"/>
+  <rect id="decoration-top"         x="2"   y="0"   width="180" height="80" fill="#31363b"/>
+  <rect id="decoration-topright"    x="190" y="0"   width="1"   height="80" fill="#31363b"/>
+  <rect id="decoration-left"        x="0"   y="90"  width="1"   height="20" fill="#232629"/>
+  <rect id="decoration-right"       x="190" y="90"  width="1"   height="20" fill="#232629"/>
+  <rect id="decoration-bottomleft"  x="0"   y="118" width="1"   height="1"  fill="#232629"/>
+  <rect id="decoration-bottom"      x="2"   y="118" width="180" height="1"  fill="#232629"/>
+  <rect id="decoration-bottomright" x="190" y="118" width="1"   height="1"  fill="#232629"/>
+  <rect id="decoration-center"      x="2"   y="90"  width="180" height="20" fill="#31363b" fill-opacity="0"/>
+
+  <!-- INACTIVE window (slightly dimmer titlebar) -->
+  <rect id="decoration-inactive-topleft"     x="0"   y="130" width="1"   height="80" fill="#2a2e32"/>
+  <rect id="decoration-inactive-top"         x="2"   y="130" width="180" height="80" fill="#2a2e32"/>
+  <rect id="decoration-inactive-topright"    x="190" y="130" width="1"   height="80" fill="#2a2e32"/>
+  <rect id="decoration-inactive-left"        x="0"   y="220" width="1"   height="20" fill="#222528"/>
+  <rect id="decoration-inactive-right"       x="190" y="220" width="1"   height="20" fill="#222528"/>
+  <rect id="decoration-inactive-bottomleft"  x="0"   y="250" width="1"   height="1"  fill="#222528"/>
+  <rect id="decoration-inactive-bottom"      x="2"   y="250" width="180" height="1"  fill="#222528"/>
+  <rect id="decoration-inactive-bottomright" x="190" y="250" width="1"   height="1"  fill="#222528"/>
+  <rect id="decoration-inactive-center"      x="2"   y="220" width="180" height="20" fill="#2a2e32" fill-opacity="0"/>
+
+  <!-- MAXIMIZED window: KWin paints only the center (no borders), so this must be
+       a SOLID titlebar fill. Without it the titlebar shows as an empty gap. -->
+  <rect id="decoration-maximized-center"           x="2" y="270" width="180" height="40" fill="#31363b"/>
+  <rect id="decoration-maximized-inactive-center"  x="2" y="270" width="180" height="40" fill="#2a2e32"/>
+</svg>

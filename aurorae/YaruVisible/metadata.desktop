@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Yaru Visible
+Comment=Ubuntu Yaru-style window buttons: always-visible filled circles, orange close.
+Encoding=UTF-8
+Type=Service
+X-KDE-ServiceTypes=KDecoration
+X-KDE-Library=kwin3_aurorae
+
+X-KDE-PluginInfo-Author=kde-adapt
+X-KDE-PluginInfo-Email=
+X-KDE-PluginInfo-Name=YaruVisible
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-License=GPL

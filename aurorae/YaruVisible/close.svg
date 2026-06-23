@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <!-- Ubuntu-orange close button. Each state group is locked to a full 24x24
+       bounding box by a transparent rect so all states align exactly. -->
+  <g id="active-center">
+    <rect x="0" y="0" width="24" height="24" fill="#000000" fill-opacity="0"/>
+    <circle cx="12" cy="12" r="9.5" fill="#e95420"/>
+    <path d="M8.3 8.3 L15.7 15.7 M15.7 8.3 L8.3 15.7" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g id="hover-center">
+    <rect x="0" y="0" width="24" height="24" fill="#000000" fill-opacity="0"/>
+    <circle cx="12" cy="12" r="9.5" fill="#f4703f"/>
+    <path d="M8.3 8.3 L15.7 15.7 M15.7 8.3 L8.3 15.7" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g id="pressed-center">
+    <rect x="0" y="0" width="24" height="24" fill="#000000" fill-opacity="0"/>
+    <circle cx="12" cy="12" r="9.5" fill="#c7431a"/>
+    <path d="M8.3 8.3 L15.7 15.7 M15.7 8.3 L8.3 15.7" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g id="inactive-center">
+    <rect x="0" y="0" width="24" height="24" fill="#000000" fill-opacity="0"/>
+    <circle cx="12" cy="12" r="9.5" fill="#a8431f"/>
+    <path d="M8.3 8.3 L15.7 15.7 M15.7 8.3 L8.3 15.7" stroke="#e0d4cf" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <!-- Gray minimize button: filled circle + short bottom bar (Yaru style). -->
+  <g id="active-center">
+    <rect x="0" y="0" width="24" height="24" fill="#000000" fill-opacity="0"/>
+    <circle cx="12" cy="12" r="9.5" fill="#5b606b"/>
+    <rect x="7.5" y="14.6" width="9" height="1.9" rx="0.95" fill="#f4f5f6"/>
+  </g>
+  <g id="hover-center">
+    <rect x="0" y="0" width="24" height="24" fill="#000000" fill-opacity="0"/>
+    <circle cx="12" cy="12" r="9.5" fill="#737a86"/>
+    <rect x="7.5" y="14.6" width="9" height="1.9" rx="0.95" fill="#ffffff"/>
+  </g>
+  <g id="pressed-center">
+    <rect x="0" y="0" width="24" height="24" fill="#000000" fill-opacity="0"/>
+    <circle cx="12" cy="12" r="9.5" fill="#4a4f58"/>
+    <rect x="7.5" y="14.6" width="9" height="1.9" rx="0.95" fill="#ffffff"/>
+  </g>
+  <g id="inactive-center">
+    <rect x="0" y="0" width="24" height="24" fill="#000000" fill-opacity="0"/>
+    <circle cx="12" cy="12" r="9.5" fill="#44474d"/>
+    <rect x="7.5" y="14.6" width="9" height="1.9" rx="0.95" fill="#9aa0a8"/>
+  </g>
+</svg>
